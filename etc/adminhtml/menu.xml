@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<!--/**
+ * Covid19 Module
+ *
+ * @category    QaisarSatti
+ * @package     QaisarSatti_Covid19
+ * @author      Muhammad Qaisar Satti
+ * @Email       qaisarssatti@gmail.com
+ *
+ */ -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+    	<update id="QaisarSatti_Extensions::qaisarsattiextensions" title="Qaisar Satti Extensions" module="Magento_Backend" sortOrder="77" resource="QaisarSatti_Extensions::qaisarsattiextensions"/>
+        <add id="QaisarSatti_Covid19::convid19parent" title="COVID19" module="QaisarSatti_Covid19" sortOrder="72"  parent="QaisarSatti_Extensions::qaisarsattiextensions" resource="QaisarSatti_Covid19::convid19parent" />
+        <add id="QaisarSatti_Covid19::convid19child" title="Configuration" module="QaisarSatti_Covid19" sortOrder="0" parent="QaisarSatti_Covid19::convid19parent" action="adminhtml/system_config/edit/section/qaisarsatti_convid19" resource="QaisarSatti_Covid19::convid19child"/>
+    </menu>
+</config>

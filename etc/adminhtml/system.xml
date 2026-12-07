@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<!--/**
+ * Covid19 Module
+ *
+ * @category    QaisarSatti
+ * @package     QaisarSatti_Covid19
+ * @author      Muhammad Qaisar Satti
+ * @Email       qaisarssatti@gmail.com
+ *
+ */  -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+     <system>
+            <tab id="qisarsatti_extensions" translate="label" sortOrder="200">
+                <label><![CDATA[<img src="https://blog.qaisarsatti.com/wp-content/uploads/sites/3/2017/09/Qaisar_logo.jpg" alt="Qaisar Satti" height="35" style="vertical-align:middle;"/>]]></label>
+            </tab> 
+        <section id="qaisarsatti_convid19" translate="label" type="text" sortOrder="100" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>COVID19</label>
+            <tab>qisarsatti_extensions</tab>
+            <resource>QaisarSatti_Covid19::config</resource>
+            <group id="general" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>General</label>
+                <field id="enabled" translate="label" type="select" sortOrder="1" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Enabeld </label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="allenabled" translate="label" type="select" sortOrder="1" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Show All Stats </label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="country" translate="label" type="multiselect" sortOrder="1" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Select Country </label>
+                    <source_model>QaisarSatti\Covid19\Model\Config\Source\CountryOptions</source_model>
+                </field>
+
+            </group>
+        </section>
+    </system>
+</config>

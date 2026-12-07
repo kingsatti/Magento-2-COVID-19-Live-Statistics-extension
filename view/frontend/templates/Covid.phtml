@@ -1,0 +1,71 @@
+<?php
+/**
+ * Covid19 Module
+ *
+ * @category    QaisarSatti
+ * @package     QaisarSatti_Covid19
+ * @author      Muhammad Qaisar Satti
+ * @Email       qaisarssatti@gmail.com
+ *
+ */
+$allRecord = $this->getAllRecord();
+if($allRecord){
+?>
+<div class="widget block block-static-block">
+    <div class="content-heading">
+        <h2 class="title">
+            <?= $block->escapeHtml(__('COVID-19 All Statistics ')) ?>
+        </h2>
+    </div>
+    <div class="coviccontainer">
+        <div class="cases">
+            <?= $block->escapeHtml(__('Total Cases')) ?><br /><?php echo $allRecord->cases ?> 
+        </div>
+        <div class="cases death">
+            <?= $block->escapeHtml(__('Total Deaths')) ?><br /><?php echo $allRecord->deaths ?> 
+        </div>
+        <div class="cases recoverd">
+            <?= $block->escapeHtml(__('Total Recovered')) ?> <br /><?php echo $allRecord->recovered ?>
+        </div>
+    </div>
+</div>
+
+<?php } 
+$countryRecord = $this->getCountryRecord();
+
+if($countryRecord){
+    foreach ($countryRecord as $key => $allRecord) {
+
+   
+?>
+<div class="widget block block-static-block">
+        <div class="content-heading">
+            <h2 class="title">
+                <?php echo $allRecord->country ?>
+            </h2>
+        </div>        
+    <div class="coviccontainer">
+        <div class="cases cases">
+            <?= $block->escapeHtml(__('Total Cases')) ?>
+            <br /><?php echo $allRecord->cases ?> 
+        </div>
+        <div class="cases "> 
+            <?= $block->escapeHtml(__('Today Cases')) ?><br /><?php echo $allRecord->todayCases ?> 
+        </div>
+        <div class="cases death">
+            <?= $block->escapeHtml(__('Deaths')) ?><br /><?php echo $allRecord->deaths ?> 
+        </div>
+        <div class="cases death">
+            <?= $block->escapeHtml(__('Today Deaths')) ?> <br /><?php echo $allRecord->todayDeaths ?> 
+        </div>
+        <div class="cases critical">
+            <?= $block->escapeHtml(__('Critical')) ?><br /><?php echo $allRecord->critical ?> 
+        </div>
+        <div class="cases recoverd">
+            <?= $block->escapeHtml(__('Recovered')) ?><br /><?php echo $allRecord->recovered ?>
+        </div>
+    </div>
+</div>
+<?php 
+}
+}?>

@@ -1,0 +1,29 @@
+
+.coviccontainer {
+    width: 100%;
+    text-align: center;
+    display: inline-block;
+}
+.cases {
+        padding: 24px;
+        font-size: 18px;
+        color: black;
+        font-weight: 600;
+        margin: 10px;
+        float: left;
+}
+.death {
+      
+      color: red;
+      
+}
+.recoverd {
+      
+      color: green;
+      
+}
+.critical {
+      
+      color: yellow;
+      
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+	 <head>
+        <css src="QaisarSatti_Covid19::css/style.css"/>
+    </head>
+    <body>
+        <referenceContainer name="content">
+            <block class="QaisarSatti\Covid19\Block\Covid" after="-"   name="qaisarsatti.covid19"  template="QaisarSatti_Covid19::Covid.phtml" />
+        </referenceContainer>
+    </body>
+</page>

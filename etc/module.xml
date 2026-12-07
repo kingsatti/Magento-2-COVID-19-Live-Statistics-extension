@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<!--/**
+ * Covid19 Module
+ *
+ * @category    QaisarSatti
+ * @package     QaisarSatti_Covid19
+ * @author      Muhammad Qaisar Satti
+ * @Email       qaisarssatti@gmail.com
+ *
+ */ -->
+ <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Module/etc/module.xsd">
+   <module name="QaisarSatti_Covid19" schema_version="1.1.0" setup_version="1.1.0"/>
+</config>
