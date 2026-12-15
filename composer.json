@@ -3,10 +3,7 @@
    "description": "Magento 2 Covid19",
    "type": "magento2-module",
    "version": "1.1.0",
-   "license": [
-       "OSL-3.0",
-       "AFL-3.0"
-   ],
+   "license": "MIT",
    "autoload": {
        "files": [
            "registration.php"
